@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>FYPMS - Integrated System</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Lexend:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      rel="stylesheet"
+    />
+   
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#2b7cee",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101822",
+              success: "#28A745",
+              warning: "#FFC107",
+              danger: "#DC3545",
+              destructive: "#D32F2F",
+              "card-light": "#ffffff",
+              "card-dark": "#1a2431",
+              "text-light-primary": "#111418",
+              "text-dark-primary": "#f0f2f4",
+              "text-light-secondary": "#617289",
+              "text-dark-secondary": "#a1acbc",
+              "border-light": "#f0f2f4",
+              "border-dark": "#343a40",
+              error: "#DC3545",
+            },
+            fontFamily: {
+              display: ["Manrope", "sans-serif"],
+              body: ["Lexend", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body
+    class="bg-background-light dark:bg-background-dark text-[#111418] dark:text-white h-screen overflow-hidden flex flex-col"
+  >
+    <div
+      id="toast-container"
+      class="fixed top-5 right-5 z-50 flex flex-col gap-2"
+    ></div>
+    <div id="app" class="h-full w-full flex flex-col"></div>
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
